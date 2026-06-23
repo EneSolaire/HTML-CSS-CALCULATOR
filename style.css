@@ -1,0 +1,81 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #239c14ad;
+    display: flex;
+    justify-content: center;
+    
+}
+div.container{
+    margin-top: 50px;
+    width: 400px;
+    height: 600px;
+    display: inline-block;
+    justify-content: center;
+    background-color: #850b0b;}
+div.container-2{
+    width: 100%;
+    height: 15%;
+    background-color: #131003c9;
+    display: inline-block;
+
+
+}
+.button{
+    width: 20%;
+    height: 23%;
+    background-color: #a38913c9;
+    color: rgb(172, 19, 19);
+    font-size: 20px;
+    justify-content: center;
+    display: inline;
+    border-radius: 10px;
+    border: 2px solid rgb(0, 0, 0);
+    margin: 10px;
+
+
+}
+#button10{
+position: absolute;
+    top: 14.5%;
+    right: 0%;
+    left: 55%;
+    bottom: 10%;
+    display: inline-block;
+    width: 4%;
+    height: 11%;
+    
+}
+#button11{
+    position: absolute;
+    top: 27.5%;
+    right: 0%;
+    left: 55%;
+    bottom: 0%;
+    display: inline-block;
+    width: 4%;
+    height: 11%;
+    
+}
+#button12{
+    position: absolute;
+    top: 40.5%;
+    right: 0%;
+    left: 55%;
+    bottom: 0%;
+    display: inline-block;
+    width: 4%;
+    height: 11%;
+    
+}
+#button13{
+    position: absolute;
+    top: 53.5%;
+    right: 0%;
+    left: 55%;
+    bottom: 0%;
+    display: inline-block;
+    width: 4%;
+    height: 11%;
+    
+}
